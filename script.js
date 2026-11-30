@@ -37,7 +37,6 @@ function buildDecks() {
 buildDecks();
 
 // Auction Items
-
 const auctionItems = [
     {
         name: "The Jade Moth",
@@ -55,7 +54,7 @@ const auctionItems = [
         image: "images/porcelain-hand-auction.png"
     },
     {
-        name: "The Nameless Painting",
+        name: "The Nameless",
         color: "blue",
         image: "images/nameless-auction.png"
     },
@@ -70,12 +69,12 @@ const auctionItems = [
         image: "images/ruby-auction.png"
     },
     {
-        name: "The Gilded Silver Signet",
+        name: "The Gilded Signet",
         color: "red",
         image: "images/signet-auction.png"
     },
     {
-        name: "The Phantom Opera Glasses",
+        name: "The Phantom's Opera Glasses",
         color: "green",
         image: "images/opera-glasses-auction.png"
     },
@@ -228,7 +227,7 @@ resetBtn.addEventListener("click", function() {
     // Reset Timer
     timerDisplay.textContent = "00:20";
     timerDisplay.classList.remove("warning");
-    timerMessage.textContent = "Waiting for next auction...";
+    timerMessage.textContent = "Awaiting the Next Auction...";
 
     // Reset Cards
     roundText.textContent = "Round 1 / 9";
@@ -240,7 +239,7 @@ resetBtn.addEventListener("click", function() {
     // Reset Auction Item
     itemImage.src = "";
     itemImage.style.display = "none";
-    itemName.textContent = "Waiting for auction...";
+    itemName.textContent = "Awaiting the Next Curio...";
     itemColor.textContent = "";
     itemColor.className = "";
     itemSection.removeAttribute("data-color");
