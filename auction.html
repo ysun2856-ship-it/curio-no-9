@@ -1,0 +1,79 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curio No. 9 | Auction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="index.html" class="back-home">← Return to the Hall</a>
+
+    <h1>Curio No. 9</h1>
+
+    <div class="game-layout">
+
+        <!-- Auction Item -->
+        <div class="item-section">
+            <h2>Curiosities</h2>
+            <p id="itemColor"></p>
+            <img id="itemImage" src="" alt="Auction Item">
+            <h3 id="itemName">Awaiting the next curio...</h3>
+        </div>
+
+        <!-- Game Controls -->
+        <div class="game-controls">
+            <h2 id="round">Round 1 / 9</h2>
+
+            <div class="timer-section">
+                <div id="timer">00:20</div>
+                <p id="timerMessage">Awaiting the next curio...</p>
+            </div>
+
+            <div class="cards">
+                <div id="redCard" class="card">Red Card</div>
+                <div id="blackCard" class="card">Black Card</div>
+            </div>
+
+            <div class="value-section">
+                <p>Total Value</p>
+                <div id="itemValue">?</div>
+            </div>
+
+            <div class="buttons">
+                <button id="drawBtn">Draw Cards</button>
+                <button id="revealBtn">Reveal Black Card</button>
+                <button id="resetBtn">Reset Game</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ending Screen -->
+    <div id="gameOver" class="game-over">
+        <div class="ending-content">
+            <div class="ending-ornament">✦ ━━ ☾ ━━ ✦</div>
+
+            <p class="ending-label">Curio No. 9 Has Been Claimed</p>
+
+            <h2>The Curse Is Upon Us</h2>
+
+            <p class="ending-story">
+                The curtain has fallen.<br>
+                The midnight bell still beckons.
+            </p>
+
+            <p>Ladies and gentlemen, until the next midnight...</p>
+
+            <div class="ending-buttons">
+                <a href="index.html">Return to the Hall</a>
+                <button onclick="location.reload()">New Auction</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
